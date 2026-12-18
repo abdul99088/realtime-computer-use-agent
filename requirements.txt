@@ -1,0 +1,10 @@
+numpy
+Pillow
+opencv-python
+mss
+pyautogui
+openai
+google-genai
+vosk
+sounddevice
+pytest

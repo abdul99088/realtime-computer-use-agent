@@ -1,0 +1,26 @@
+{
+  "provider": "gemini",
+  "instruction": "click the Windows Start button on the taskbar",
+  "results": {
+    "1024px": {
+      "image_kb": 52.7,
+      "replies_with_valid_action": "6/6",
+      "warm_first_action_min_s": 1.3009093000000576,
+      "warm_first_action_max_s": 6.257689699996263,
+      "cold_first_action_s": 6.92972670000745,
+      "warm_first_action_median_s": 2.2906785999948625,
+      "warm_full_reply_median_s": 2.2906785999948625,
+      "example_reply": "{\"op\":\"click\",\"x\":18,\"y\":969}\n{\"op\":\"done\"}"
+    },
+    "full": {
+      "image_kb": 164.8,
+      "replies_with_valid_action": "6/6",
+      "warm_first_action_min_s": 1.6690860999951838,
+      "warm_first_action_max_s": 19.57359460000589,
+      "cold_first_action_s": 8.80670870000904,
+      "warm_first_action_median_s": 12.868000100002973,
+      "warm_full_reply_median_s": 12.868000100002973,
+      "example_reply": "{\"op\":\"click\",\"x\":298,y\":974}\n{\"op\":\"done\"}"
+    }
+  }
+}
